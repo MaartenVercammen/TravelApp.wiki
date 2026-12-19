@@ -1,0 +1,5 @@
+= UseCases
+
+Use-cases are the things the application should do
+
+== List of Travels
